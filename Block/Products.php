@@ -10,7 +10,7 @@ class Products extends Template
      * Plus tard, nous les récupérerons depuis une API
      */
     public function getProducts()
-    {
+    { 
         return [
             [
                 'id' => 1,
