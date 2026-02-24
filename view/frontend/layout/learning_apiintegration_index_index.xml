@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <title>Intégration API - Liste des Produits</title>
+    </head>
+    <body>
+        <referenceContainer name="content">
+            <block class="Learning\ApiIntegration\Block\Products" 
+                   name="learning.products" 
+                   template="Learning_ApiIntegration::products.phtml"/>
+        </referenceContainer>
+    </body>
+</page>
+
+<!-- 
+**Explication :**
+- **Nom du fichier** : `learning_apiintegration_index_index.xml` correspond à la route `apiintegration/index/index`
+- **`<title>`** : Titre de la page dans l'onglet du navigateur
+- **`referenceContainer name="content"`** : Zone principale du contenu
+- **`block class`** : Indique quel Block utiliser (`Learning\ApiIntegration\Block\Products`)
+- **`template`** : Indique quel fichier PHTML afficher
+ -->
