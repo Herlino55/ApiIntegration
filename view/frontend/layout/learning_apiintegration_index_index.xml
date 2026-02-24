@@ -1,18 +1,19 @@
 <?xml version="1.0"?>
 <page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+      layout="empty"
       xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <head>
-        <title>Intégration API - Liste des Produits</title>
+        <title>API Integration</title>
     </head>
     <body>
-        <referenceContainer name="content">
+        <referenceContainer name="root">
             <block class="Learning\ApiIntegration\Block\Products" 
-                   name="learning.products" 
-                   template="Learning_ApiIntegration::products.phtml"/>
+                   name="learning_products" 
+                   template="Learning_ApiIntegration::products.phtml"
+                   cacheable="false"/>
         </referenceContainer>
     </body>
 </page>
-
 <!-- 
 **Explication :**
 - **Nom du fichier** : `learning_apiintegration_index_index.xml` correspond à la route `apiintegration/index/index`
